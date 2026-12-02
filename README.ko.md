@@ -1,6 +1,6 @@
 # margin-ta
 
-Read-only technical-analysis pipeline — generate multi-horizon stances with indicator consensus, tiered S/R and market/sector risk dashboard.
+Read-only technical-analysis CLI for US and Korean stocks and crypto: 30+ indicators, daily/weekly/monthly stances, indicator consensus, tiered support/resistance and a market/sector risk dashboard. Python.
 
 [English](README.md)
 

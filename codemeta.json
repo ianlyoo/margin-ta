@@ -2,7 +2,7 @@
   "@context": "https://doi.org/10.5438/crossref",
   "@type": "SoftwareSourceCode",
   "name": "margin-ta",
-  "description": "Read-only technical-analysis pipeline — generate multi-horizon stances with indicator consensus, tiered S/R and market/sector risk dashboard.",
+  "description": "Read-only technical-analysis CLI for US and Korean stocks and crypto: 30+ indicators, daily/weekly/monthly stances, indicator consensus, tiered support/resistance and a market/sector risk dashboard. Python.",
   "version": "3.0.0",
   "license": "https://spdx.org/licenses/MIT",
   "codeRepository": "https://github.com/ianlyoo/margin-ta",
@@ -13,14 +13,14 @@
     {
       "@type": "Person",
       "givenName": "Ian",
-      "familyName": "Yoo",
+      "familyName": "Lyoo",
       "alternateName": "ianlyoo"
     }
   ],
   "provider": {
     "@type": "Person",
     "givenName": "Ian",
-    "familyName": "Yoo",
+    "familyName": "Lyoo",
     "alternateName": "ianlyoo"
   },
   "programmingLanguage": "Python",
